@@ -1,0 +1,2376 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yoshiki Matsuda — Webマーケティング・企画ディレクション × 生成AI業務自動化</title>
+    <meta
+      name="description"
+      content="松田 佳起（Yoshiki Matsuda）のポートフォリオ。データ分析に基づくWebマーケティング・企画ディレクションによる売上最大化（前年比120%・予算達成率204%）と、GAS・生成AIを活用した業務自動化（年間600時間削減）の実績。"
+    />
+    <meta
+      property="og:title"
+      content="Yoshiki Matsuda — Webマーケティング・企画ディレクション × 生成AI業務自動化"
+    />
+    <meta
+      property="og:description"
+      content="松田 佳起（Yoshiki Matsuda）のポートフォリオ。データ分析に基づくWebマーケティング・企画ディレクションによる売上最大化（前年比120%・予算達成率204%）と、GAS・生成AIを活用した業務自動化（年間600時間削減）の実績。"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;600;800&family=Noto+Sans+JP:wght@300;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-main: #0c0c0c;
+        --bg-sub: #141414;
+        --bg-light: #f5f0e8;
+        --bg-footer: #0a0a0a;
+        --text-light: #ede8df;
+        --text-dark: #1a1a1a;
+        --text-muted: #6b6560;
+        --text-secondary-light: #a39b92;
+        --accent: #e07a30;
+        --accent-amber: #c9973a;
+        --hairline-dark: rgba(237, 232, 223, 0.1);
+        --hairline-light: rgba(26, 26, 26, 0.12);
+        --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        background-color: var(--bg-main);
+        color: var(--text-light);
+        font-family: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow-x: hidden;
+      }
+
+      body {
+        background-color: var(--bg-main);
+        color: var(--text-light);
+        line-height: 1.65;
+        overflow-x: hidden;
+      }
+
+      .en {
+        font-family: 'Inter', sans-serif;
+      }
+
+      .jp {
+        font-family: 'Noto Sans JP', sans-serif;
+        font-feature-settings: "palt";
+        letter-spacing: 0.06em;
+      }
+
+      .tabular {
+        font-variant-numeric: tabular-nums;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button {
+        font: inherit;
+        color: inherit;
+        background: none;
+        border: none;
+        cursor: pointer;
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 4px;
+      }
+
+      /* Navigation */
+      .site-header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 50;
+        padding: 1.5rem clamp(1.25rem, 4vw, 4rem);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+        background-color: transparent;
+        transition:
+          background-color 0.35s var(--ease-editorial),
+          backdrop-filter 0.35s var(--ease-editorial),
+          padding 0.35s var(--ease-editorial),
+          border-color 0.35s var(--ease-editorial);
+        border-bottom: 1px solid transparent;
+      }
+
+      .site-header.scrolled {
+        background-color: rgba(12, 12, 12, 0.84);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        padding-top: 1.05rem;
+        padding-bottom: 1.05rem;
+        border-bottom-color: rgba(237, 232, 223, 0.08);
+      }
+
+      .brand-logo {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.85rem;
+        font-weight: 600;
+        letter-spacing: 0.15em;
+        color: var(--text-light);
+        white-space: nowrap;
+        flex-shrink: 0;
+        text-transform: uppercase;
+      }
+
+      .nav-desktop {
+        display: flex;
+        align-items: center;
+        gap: clamp(1.5rem, 3vw, 2.75rem);
+      }
+
+      .nav-link {
+        position: relative;
+        font-family: 'Inter', sans-serif;
+        font-size: 0.8125rem;
+        font-weight: 300;
+        letter-spacing: 0.12em;
+        color: var(--text-light);
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding: 0.35rem 0;
+        transition: color 0.2s var(--ease-editorial);
+      }
+
+      .nav-link::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        height: 1px;
+        background-color: var(--accent);
+        transform: scaleX(0);
+        transform-origin: right;
+        transition: transform 0.3s var(--ease-editorial);
+      }
+
+      .nav-link:hover,
+      .nav-link:focus-visible {
+        color: var(--accent);
+      }
+
+      .nav-link:hover::after,
+      .nav-link:focus-visible::after {
+        transform: scaleX(1);
+        transform-origin: left;
+      }
+
+      .hamburger-btn {
+        display: none;
+        width: 44px;
+        height: 44px;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        z-index: 60;
+      }
+
+      .hamburger-lines {
+        width: 22px;
+        height: 12px;
+        position: relative;
+        display: block;
+      }
+
+      .hamburger-lines span {
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: 1.5px;
+        background-color: var(--text-light);
+        transition: transform 0.3s var(--ease-editorial), opacity 0.2s ease;
+      }
+
+      .hamburger-lines span:nth-child(1) {
+        top: 0;
+      }
+
+      .hamburger-lines span:nth-child(2) {
+        bottom: 0;
+      }
+
+      .hamburger-btn[aria-expanded='true'] .hamburger-lines span:nth-child(1) {
+        transform: translateY(5.25px) rotate(45deg);
+      }
+
+      .hamburger-btn[aria-expanded='true'] .hamburger-lines span:nth-child(2) {
+        transform: translateY(-5.25px) rotate(-45deg);
+      }
+
+      .mobile-drawer {
+        position: fixed;
+        inset: 0;
+        background-color: rgba(12, 12, 12, 0.97);
+        backdrop-filter: blur(18px);
+        z-index: 55;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 2rem clamp(1.5rem, 6vw, 3rem);
+        gap: 1.5rem;
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-12px);
+        transition: opacity 0.35s var(--ease-editorial), transform 0.35s var(--ease-editorial);
+      }
+
+      .mobile-drawer.open {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+      }
+
+      .mobile-nav-link {
+        font-family: 'Inter', sans-serif;
+        font-size: 2rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        color: var(--text-light);
+        padding: 0.5rem 0;
+        border-bottom: 1px solid var(--hairline-dark);
+        transition: color 0.2s var(--ease-editorial), padding-left 0.2s var(--ease-editorial);
+      }
+
+      .mobile-nav-link:hover {
+        color: var(--accent);
+        padding-left: 0.5rem;
+      }
+
+      /* Hero Section */
+      .hero {
+        position: relative;
+        min-height: 100vh;
+        min-height: 100svh;
+        background-color: var(--bg-main);
+        display: flex;
+        align-items: flex-end;
+        padding: 7.5rem clamp(1.5rem, 6vw, 7rem) clamp(4.5rem, 9vh, 7rem);
+        overflow: hidden;
+      }
+
+      .hero-svg-bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      .hero-editorial-rule {
+        position: absolute;
+        top: 0;
+        right: clamp(2rem, 10vw, 12rem);
+        width: 1px;
+        height: 100%;
+        background: linear-gradient(
+          to bottom,
+          transparent 0%,
+          rgba(237, 232, 223, 0.08) 28%,
+          rgba(224, 122, 48, 0.16) 72%,
+          transparent 100%
+        );
+        z-index: 1;
+        pointer-events: none;
+      }
+
+      .hero-inner {
+        position: relative;
+        z-index: 2;
+        max-width: 1240px;
+        width: 100%;
+        text-align: left;
+      }
+
+      .hero-stagger {
+        opacity: 0;
+        transform: translateY(26px);
+        animation: heroFadeUp 0.9s var(--ease-editorial) forwards;
+      }
+
+      .hero-stagger-1 {
+        animation-delay: 0s;
+      }
+
+      .hero-stagger-2 {
+        animation-delay: 0.2s;
+      }
+
+      .hero-stagger-3 {
+        animation-delay: 0.4s;
+      }
+
+      .hero-stagger-4 {
+        animation-delay: 0.6s;
+      }
+
+      @keyframes heroFadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(26px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .hero-label {
+        font-size: 0.8125rem;
+        font-weight: 300;
+        color: var(--text-secondary-light);
+        margin-bottom: clamp(1rem, 2.5vw, 1.85rem);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.65rem 1.25rem;
+      }
+
+      .hero-label .sep {
+        color: var(--accent);
+      }
+
+      .hero-name {
+        font-family: 'Inter', sans-serif;
+        font-size: clamp(3.75rem, 11.2vw, 9.5rem);
+        font-weight: 800;
+        line-height: 0.93;
+        letter-spacing: -0.035em;
+        margin-bottom: clamp(1.75rem, 3.8vw, 2.75rem);
+      }
+
+      .hero-name .first {
+        display: block;
+        color: var(--accent);
+      }
+
+      .hero-name .last {
+        display: block;
+        color: var(--text-light);
+        padding-left: clamp(0rem, 4vw, 4.5rem);
+      }
+
+      .hero-bottom-grid {
+        padding-left: clamp(0rem, 4vw, 4.5rem);
+        display: grid;
+        grid-template-columns: minmax(0, 1.3fr) auto;
+        align-items: end;
+        gap: 2rem 4rem;
+        max-width: 64rem;
+      }
+
+      .hero-copy-block {
+        display: flex;
+        flex-direction: column;
+        gap: 0.95rem;
+      }
+
+      .hero-catchcopy {
+        font-size: clamp(1.1rem, 1.9vw, 1.45rem);
+        font-weight: 700;
+        color: var(--text-light);
+        text-wrap: balance;
+      }
+
+      .hero-summary {
+        font-size: clamp(0.875rem, 1.15vw, 0.95rem);
+        font-weight: 300;
+        line-height: 1.85;
+        color: var(--text-secondary-light);
+        max-width: 39rem;
+      }
+
+      .ghost-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.85rem;
+        padding: 0.85rem 1.85rem;
+        min-height: 44px;
+        border: 1px solid rgba(237, 232, 223, 0.28);
+        font-family: 'Inter', sans-serif;
+        font-size: 0.85rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        color: var(--text-light);
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition:
+          border-color 0.2s var(--ease-editorial),
+          background-color 0.2s var(--ease-editorial),
+          color 0.2s var(--ease-editorial);
+      }
+
+      .ghost-btn .arrow {
+        display: inline-block;
+        transition: transform 0.25s var(--ease-editorial);
+      }
+
+      .ghost-btn:hover,
+      .ghost-btn:focus-visible {
+        border-color: var(--accent);
+        background-color: rgba(224, 122, 48, 0.1);
+        color: var(--accent);
+      }
+
+      .ghost-btn:hover .arrow {
+        transform: translateX(5px);
+      }
+
+      /* Highlight KPI Strip */
+      .kpi-section {
+        background-color: var(--bg-main);
+        border-top: 1px solid var(--hairline-dark);
+        padding: clamp(3.5rem, 7vw, 5.5rem) clamp(1.5rem, 6vw, 7rem);
+      }
+
+      .kpi-grid {
+        max-width: 1240px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: clamp(2rem, 4vw, 4rem);
+      }
+
+      .kpi-item {
+        display: flex;
+        flex-direction: column;
+        gap: 0.65rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid rgba(224, 122, 48, 0.35);
+      }
+
+      .kpi-label {
+        font-size: 0.8rem;
+        font-weight: 300;
+        color: var(--text-secondary-light);
+      }
+
+      .kpi-value {
+        font-family: 'Inter', sans-serif;
+        font-size: clamp(2.15rem, 4.2vw, 3.6rem);
+        font-weight: 800;
+        line-height: 1.05;
+        letter-spacing: -0.03em;
+        color: var(--text-light);
+      }
+
+      .kpi-value.accent {
+        color: var(--accent);
+      }
+
+      .kpi-unit {
+        font-size: 0.48em;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        margin-left: 0.15em;
+        opacity: 0.9;
+      }
+
+      .kpi-context {
+        font-size: 0.82rem;
+        font-weight: 300;
+        color: var(--text-muted);
+      }
+
+      /* Scroll Reveal */
+      .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition:
+          opacity 0.85s var(--ease-editorial),
+          transform 0.85s var(--ease-editorial);
+      }
+
+      .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Works Section (Filmstrip Horizontal Scroll) */
+      .works-section {
+        background-color: var(--bg-sub);
+        padding: clamp(5.5rem, 11vw, 9rem) 0 clamp(5.5rem, 11vw, 9.5rem);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .works-header {
+        padding: 0 clamp(1.5rem, 6vw, 7rem);
+        margin-bottom: clamp(2.5rem, 5vw, 4rem);
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 2rem;
+        flex-wrap: wrap;
+      }
+
+      .works-heading {
+        font-family: 'Inter', sans-serif;
+        font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        line-height: 1;
+        color: var(--text-light);
+      }
+
+      .works-hint {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.78rem;
+        font-weight: 300;
+        letter-spacing: 0.14em;
+        color: var(--text-muted);
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+      }
+
+      .works-hint-line {
+        width: 36px;
+        height: 1px;
+        background-color: var(--text-muted);
+        display: inline-block;
+      }
+
+      .filmstrip-viewport {
+        width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        cursor: grab;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        user-select: none;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .filmstrip-viewport::-webkit-scrollbar {
+        display: none;
+      }
+
+      .filmstrip-viewport.is-dragging {
+        cursor: grabbing;
+      }
+
+      .filmstrip-track {
+        display: flex;
+        align-items: stretch;
+        width: max-content;
+        padding: 0 clamp(1.5rem, 6vw, 7rem);
+        position: relative;
+      }
+
+      .filmstrip-frame-group {
+        display: flex;
+        align-items: stretch;
+      }
+
+      .film-card {
+        width: clamp(290px, 56vw, 780px);
+        flex-shrink: 0;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .film-sprocket-rail {
+        width: 100%;
+        height: 22px;
+        display: block;
+        color: rgba(237, 232, 223, 0.16);
+      }
+
+      .film-thumb-btn {
+        position: relative;
+        display: block;
+        width: 100%;
+        aspect-ratio: 2.35 / 1;
+        overflow: hidden;
+        background-color: #0b0b0b;
+        border-top: 1px solid rgba(237, 232, 223, 0.12);
+        border-bottom: 1px solid rgba(237, 232, 223, 0.12);
+        text-align: left;
+      }
+
+      .film-thumb-btn img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.65s var(--ease-editorial);
+        pointer-events: none;
+      }
+
+      .film-thumb-glow {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          circle at center,
+          rgba(224, 122, 48, 0.9) 0%,
+          rgba(224, 122, 48, 0.65) 60%,
+          rgba(224, 122, 48, 0.35) 100%
+        );
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.35s var(--ease-editorial);
+        mix-blend-mode: screen;
+      }
+
+      .film-thumb-fallback {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #161616 0%, #241911 100%);
+        color: var(--text-muted);
+        font-family: 'Inter', sans-serif;
+        font-size: 0.875rem;
+        letter-spacing: 0.12em;
+        z-index: -1;
+      }
+
+      .film-card:hover .film-thumb-btn img,
+      .film-thumb-btn:focus-visible img {
+        transform: scale(1.035);
+      }
+
+      .film-card:hover .film-thumb-glow,
+      .film-thumb-btn:focus-visible .film-thumb-glow {
+        opacity: 0.15;
+      }
+
+      .film-meta {
+        margin-top: 1.25rem;
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 1.5rem;
+        padding-right: 0.25rem;
+      }
+
+      .film-title {
+        font-size: clamp(1.15rem, 1.9vw, 1.55rem);
+        font-weight: 700;
+        color: var(--text-light);
+        transition: color 0.2s var(--ease-editorial);
+      }
+
+      .film-card:hover .film-title {
+        color: var(--accent);
+      }
+
+      .film-category {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.8125rem;
+        font-weight: 300;
+        letter-spacing: 0.1em;
+        color: var(--accent-amber);
+        white-space: nowrap;
+      }
+
+      .film-perforation-divider {
+        width: clamp(44px, 5vw, 76px);
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-bottom: 3rem;
+      }
+
+      .film-perforation-svg {
+        width: 24px;
+        height: 100%;
+        min-height: 150px;
+        max-height: 300px;
+      }
+
+      /* Editorial Results Table & Automation Showcase inside Works / Results */
+      .results-wrapper {
+        padding: clamp(5rem, 10vw, 8.5rem) clamp(1.5rem, 6vw, 7rem) 0;
+        max-width: 1440px;
+        margin: 0 auto;
+      }
+
+      .results-split {
+        display: grid;
+        grid-template-columns: minmax(200px, 0.34fr) minmax(0, 0.66fr);
+        gap: clamp(2rem, 5vw, 5rem);
+        align-items: start;
+        padding-top: clamp(3rem, 6vw, 4.5rem);
+        border-top: 1px solid var(--hairline-dark);
+      }
+
+      .results-kicker {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 0.85rem;
+      }
+
+      .results-title {
+        font-size: clamp(1.5rem, 2.8vw, 2.25rem);
+        font-weight: 700;
+        color: var(--text-light);
+        line-height: 1.35;
+        margin-bottom: 1rem;
+      }
+
+      .results-note {
+        font-size: 0.875rem;
+        font-weight: 300;
+        color: var(--text-muted);
+        line-height: 1.8;
+      }
+
+      .table-scroll {
+        width: 100%;
+        overflow-x: auto;
+      }
+
+      .results-table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 600px;
+      }
+
+      .results-table th {
+        font-size: 0.75rem;
+        font-weight: 300;
+        color: var(--text-muted);
+        text-align: left;
+        padding: 0 0.75rem 1rem 0;
+        border-bottom: 1px solid var(--hairline-dark);
+        white-space: nowrap;
+      }
+
+      .results-table th.num,
+      .results-table td.num {
+        text-align: right;
+        padding-right: 0;
+        padding-left: 1rem;
+      }
+
+      .results-table td {
+        padding: 1.25rem 0.75rem 1.25rem 0;
+        border-bottom: 1px solid var(--hairline-dark);
+        font-size: 0.9375rem;
+        font-weight: 300;
+        color: var(--text-light);
+        vertical-align: baseline;
+      }
+
+      .results-table tr:hover td {
+        background-color: rgba(237, 232, 223, 0.02);
+      }
+
+      .results-table td.cat {
+        font-size: 0.8125rem;
+        color: var(--text-secondary-light);
+        white-space: nowrap;
+      }
+
+      .results-table td.plan-name {
+        font-weight: 700;
+      }
+
+      .results-table td.rate {
+        font-family: 'Inter', 'Noto Sans JP', sans-serif;
+        font-weight: 800;
+        color: var(--accent);
+        white-space: nowrap;
+      }
+
+      /* Automation Project Block */
+      .automation-block {
+        margin-top: clamp(5rem, 10vw, 8.5rem);
+        padding-top: clamp(3rem, 6vw, 4.5rem);
+        border-top: 1px solid var(--hairline-dark);
+        display: grid;
+        grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+        gap: clamp(2.5rem, 6vw, 5.5rem);
+        align-items: start;
+      }
+
+      .automation-title {
+        font-size: clamp(1.5rem, 2.8vw, 2.25rem);
+        font-weight: 700;
+        color: var(--text-light);
+        margin-bottom: 0.85rem;
+      }
+
+      .automation-stack {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.8125rem;
+        font-weight: 300;
+        color: var(--accent-amber);
+        line-height: 1.7;
+        margin-bottom: 2rem;
+      }
+
+      .automation-details {
+        display: flex;
+        flex-direction: column;
+        border-top: 1px solid var(--hairline-dark);
+      }
+
+      .automation-row {
+        display: grid;
+        grid-template-columns: 9.5rem minmax(0, 1fr);
+        gap: 1.25rem;
+        padding: 1.15rem 0;
+        border-bottom: 1px solid var(--hairline-dark);
+      }
+
+      .automation-key {
+        font-size: 0.8125rem;
+        font-weight: 700;
+        color: var(--text-secondary-light);
+      }
+
+      .automation-val {
+        font-size: 0.9125rem;
+        font-weight: 300;
+        line-height: 1.8;
+        color: var(--text-light);
+      }
+
+      .code-panel {
+        background-color: #0b0b0b;
+        border: 1px solid var(--hairline-dark);
+        padding: 0;
+        overflow: hidden;
+      }
+
+      .code-panel-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.85rem 1.25rem;
+        border-bottom: 1px solid var(--hairline-dark);
+      }
+
+      .code-filename {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        color: var(--text-secondary-light);
+      }
+
+      .copy-code-btn {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        color: var(--accent);
+        padding: 0.35rem 0.75rem;
+        min-height: 32px;
+        border: 1px solid rgba(224, 122, 48, 0.35);
+        transition: background-color 0.2s ease, color 0.2s ease;
+      }
+
+      .copy-code-btn:hover {
+        background-color: rgba(224, 122, 48, 0.12);
+      }
+
+      .code-pre {
+        padding: 1.5rem 1.25rem;
+        overflow-x: auto;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 0.84rem;
+        line-height: 1.75;
+        color: var(--text-light);
+      }
+
+      .code-comment {
+        color: var(--text-muted);
+      }
+
+      .code-kw {
+        color: var(--accent);
+      }
+
+      .code-const {
+        color: var(--accent-amber);
+      }
+
+      /* About Section (Light Contrast #f5f0e8) */
+      .about-section {
+        background-color: var(--bg-light);
+        color: var(--text-dark);
+        padding: clamp(6rem, 13vw, 11.5rem) clamp(1.5rem, 6vw, 7rem);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .about-grid {
+        max-width: 1280px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: minmax(140px, 0.36fr) minmax(0, 0.64fr);
+        gap: clamp(2rem, 6vw, 6rem);
+        align-items: start;
+      }
+
+      .about-initial-col {
+        position: relative;
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+      }
+
+      .about-initial {
+        font-family: 'Inter', sans-serif;
+        font-size: clamp(8.5rem, 16vw, 15rem);
+        font-weight: 800;
+        line-height: 0.82;
+        letter-spacing: -0.05em;
+        color: var(--text-dark);
+        opacity: 0.06;
+        user-select: none;
+      }
+
+      .about-content {
+        padding-top: clamp(0.5rem, 3vw, 2.75rem);
+        max-width: 42rem;
+      }
+
+      .about-label {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 1.5rem;
+      }
+
+      .about-heading {
+        font-size: clamp(1.75rem, 3.4vw, 2.6rem);
+        font-weight: 700;
+        line-height: 1.4;
+        color: var(--text-dark);
+        margin-bottom: 1.75rem;
+        text-wrap: balance;
+      }
+
+      .about-body {
+        font-size: clamp(0.95rem, 1.3vw, 1.0625rem);
+        font-weight: 300;
+        line-height: 1.95;
+        color: #3a3531;
+        margin-bottom: clamp(2.5rem, 5vw, 3.75rem);
+      }
+
+      .career-list {
+        list-style: none;
+        border-top: 1px solid var(--hairline-light);
+      }
+
+      .career-item {
+        padding: 1.15rem 0;
+        border-bottom: 1px solid var(--hairline-light);
+        font-size: clamp(0.92rem, 1.2vw, 1rem);
+        font-weight: 300;
+        color: var(--text-dark);
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* Skills Section (#141414) */
+      .skills-section {
+        background-color: var(--bg-sub);
+        padding: clamp(6rem, 12vw, 10rem) clamp(1.5rem, 6vw, 7rem);
+      }
+
+      .skills-container {
+        max-width: 1280px;
+        margin: 0 auto;
+      }
+
+      .skills-header {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 2rem;
+        margin-bottom: clamp(3rem, 7vw, 5.5rem);
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid var(--hairline-dark);
+      }
+
+      .skills-heading {
+        font-family: 'Inter', sans-serif;
+        font-size: clamp(2rem, 4vw, 3.25rem);
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        color: var(--text-light);
+      }
+
+      .skills-sub {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.78rem;
+        font-weight: 300;
+        letter-spacing: 0.16em;
+        color: var(--text-muted);
+      }
+
+      .skills-row {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: clamp(2rem, 3.5vw, 3.5rem);
+        align-items: start;
+      }
+
+      .skill-item {
+        padding-top: 0;
+        transition: transform 0.3s var(--ease-editorial);
+      }
+
+      .skill-item:nth-child(2) {
+        margin-top: 2.5rem;
+      }
+
+      .skill-item:nth-child(3) {
+        margin-top: 1rem;
+      }
+
+      .skill-item:nth-child(4) {
+        margin-top: 3.5rem;
+      }
+
+      .skill-icon-wrap {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 1.75rem;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+      }
+
+      .skill-svg {
+        width: 40px;
+        height: 40px;
+        stroke: var(--accent);
+        stroke-width: 1.2px;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        transition: filter 0.3s var(--ease-editorial), transform 0.3s var(--ease-editorial);
+      }
+
+      .skill-item:hover .skill-svg {
+        filter: drop-shadow(0 0 12px rgba(224, 122, 48, 0.75));
+        transform: translateY(-2px);
+      }
+
+      .skill-title-jp {
+        font-size: 1.125rem;
+        font-weight: 700;
+        color: var(--text-light);
+        margin-bottom: 0.35rem;
+      }
+
+      .skill-title-en {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        color: var(--accent-amber);
+        margin-bottom: 1rem;
+      }
+
+      .skill-tools {
+        font-size: 0.85rem;
+        font-weight: 300;
+        color: var(--text-muted);
+        line-height: 1.65;
+      }
+
+      /* Contact Section (#0c0c0c) */
+      .contact-section {
+        background-color: var(--bg-main);
+        padding: clamp(7rem, 15vw, 13rem) clamp(1.5rem, 6vw, 4rem);
+        text-align: center;
+      }
+
+      .contact-inner {
+        max-width: 960px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .contact-heading {
+        font-family: 'Inter', sans-serif;
+        font-size: clamp(3rem, 8vw, 7rem);
+        font-weight: 800;
+        line-height: 0.98;
+        letter-spacing: -0.035em;
+        color: var(--text-light);
+        margin-bottom: clamp(1.75rem, 4vw, 2.5rem);
+      }
+
+      .contact-heading span {
+        display: block;
+      }
+
+      .contact-sub {
+        font-size: clamp(0.95rem, 1.4vw, 1.0625rem);
+        font-weight: 300;
+        color: var(--text-muted);
+        margin-bottom: clamp(2rem, 4vw, 3rem);
+      }
+
+      .contact-email {
+        position: relative;
+        display: inline-block;
+        font-family: 'Inter', sans-serif;
+        font-size: clamp(1.125rem, 2.4vw, 1.85rem);
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        color: var(--accent);
+        padding: 0.4rem 0;
+        margin-bottom: clamp(3rem, 6vw, 4.5rem);
+      }
+
+      .contact-email::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        height: 1.5px;
+        background-color: var(--accent);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.35s var(--ease-editorial);
+      }
+
+      .contact-email:hover::after,
+      .contact-email:focus-visible::after {
+        transform: scaleX(1);
+      }
+
+      .sns-row {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: clamp(1.5rem, 4vw, 2.5rem);
+      }
+
+      .sns-link {
+        width: 44px;
+        height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text-muted);
+        transition: color 0.2s var(--ease-editorial), transform 0.2s var(--ease-editorial);
+      }
+
+      .sns-link svg {
+        width: 20px;
+        height: 20px;
+        stroke: currentColor;
+        stroke-width: 1.4;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .sns-link:hover,
+      .sns-link:focus-visible {
+        color: var(--accent);
+        transform: translateY(-2px);
+      }
+
+      /* Footer (#0a0a0a) */
+      .site-footer {
+        background-color: var(--bg-footer);
+        position: relative;
+        padding: 2.5rem 1.5rem;
+        text-align: center;
+      }
+
+      .footer-gradient-line {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          rgba(224, 122, 48, 0.55) 35%,
+          rgba(201, 151, 58, 0.75) 50%,
+          rgba(224, 122, 48, 0.55) 65%,
+          transparent 100%
+        );
+      }
+
+      .footer-copy {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.78rem;
+        font-weight: 300;
+        letter-spacing: 0.12em;
+        color: var(--text-muted);
+      }
+
+      /* Film Lightbox Modal */
+      .lightbox {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        background-color: rgba(10, 10, 10, 0.94);
+        backdrop-filter: blur(14px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: clamp(1.25rem, 4vw, 3rem);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s var(--ease-editorial);
+      }
+
+      .lightbox.open {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .lightbox-dialog {
+        width: 100%;
+        max-width: 980px;
+        position: relative;
+      }
+
+      .lightbox-close {
+        position: absolute;
+        top: -3.25rem;
+        right: 0;
+        width: 44px;
+        height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text-light);
+        font-size: 1.25rem;
+        border: 1px solid var(--hairline-dark);
+        transition: border-color 0.2s ease, color 0.2s ease;
+      }
+
+      .lightbox-close:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+
+      .lightbox-frame {
+        width: 100%;
+        aspect-ratio: 2.35 / 1;
+        background-color: #050505;
+        border: 1px solid var(--hairline-dark);
+        overflow: hidden;
+      }
+
+      .lightbox-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .lightbox-info {
+        margin-top: 1.5rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 1rem 2rem;
+      }
+
+      .lightbox-title {
+        font-size: clamp(1.35rem, 2.8vw, 2rem);
+        font-weight: 700;
+        color: var(--text-light);
+      }
+
+      .lightbox-category {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.8125rem;
+        font-weight: 300;
+        letter-spacing: 0.14em;
+        color: var(--accent);
+      }
+
+      .lightbox-desc {
+        margin-top: 0.85rem;
+        font-size: 0.92rem;
+        font-weight: 300;
+        color: var(--text-secondary-light);
+        max-width: 44rem;
+        line-height: 1.85;
+      }
+
+      /* Responsive Breakpoints (375px - 1440px) */
+      @media (max-width: 1024px) {
+        .hero-bottom-grid {
+          grid-template-columns: 1fr;
+          align-items: start;
+        }
+
+        .results-split,
+        .automation-block {
+          grid-template-columns: 1fr;
+          gap: 2.25rem;
+        }
+
+        .skills-row {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 3rem 2.5rem;
+        }
+
+        .skill-item:nth-child(n) {
+          margin-top: 0;
+        }
+
+        .skill-item:nth-child(2),
+        .skill-item:nth-child(4) {
+          margin-top: 1.5rem;
+        }
+
+        .about-grid {
+          grid-template-columns: 1fr;
+          gap: 1.5rem;
+        }
+
+        .about-initial {
+          font-size: 9rem;
+        }
+
+        .about-content {
+          padding-top: 0;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .nav-desktop {
+          display: none;
+        }
+
+        .hamburger-btn {
+          display: inline-flex;
+        }
+
+        .hero-name .last,
+        .hero-bottom-grid {
+          padding-left: 0;
+        }
+
+        .hero-editorial-rule {
+          display: none;
+        }
+
+        .kpi-grid {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+
+        .skills-header {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 0.5rem;
+        }
+
+        .automation-row {
+          grid-template-columns: 1fr;
+          gap: 0.4rem;
+        }
+      }
+
+      @media (max-width: 540px) {
+        .skills-row {
+          grid-template-columns: 1fr;
+          gap: 2.75rem;
+        }
+
+        .skill-item:nth-child(n) {
+          margin-top: 0;
+        }
+
+        .film-meta {
+          flex-direction: column;
+          gap: 0.25rem;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        .hero-stagger,
+        .reveal {
+          opacity: 1 !important;
+          transform: none !important;
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader">
+      <a href="#hero" class="brand-logo">Yoshiki Matsuda</a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#works" class="nav-link">Works</a>
+        <a href="#results" class="nav-link">Results</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button
+        type="button"
+        class="hamburger-btn"
+        id="hamburgerBtn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span class="hamburger-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#works" class="mobile-nav-link">Works</a>
+      <a href="#results" class="mobile-nav-link">Results</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#skills" class="mobile-nav-link">Skills</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="hero">
+        <svg
+          class="hero-svg-bg"
+          id="heroParticlesSvg"
+          aria-hidden="true"
+          preserveAspectRatio="none"
+        >
+          <g id="particleLines"></g>
+          <g id="particleNodes"></g>
+        </svg>
+        <div class="hero-editorial-rule" aria-hidden="true"></div>
+
+        <div class="hero-inner">
+          <p class="hero-label hero-stagger hero-stagger-1">
+            <span>Web Marketing</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span>Planning &amp; Direction</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span>AI &amp; GAS Automation</span>
+          </p>
+
+          <h1 class="hero-name hero-stagger hero-stagger-2">
+            <span class="first">Yoshiki</span>
+            <span class="last">Matsuda</span>
+          </h1>
+
+          <div class="hero-bottom-grid">
+            <div class="hero-copy-block hero-stagger hero-stagger-3">
+              <p class="hero-catchcopy jp">
+                数字を伸ばすマーケ設計と、現場を変えるAI業務自動化。
+              </p>
+              <p class="hero-summary jp">
+                GA4・データ分析を起点としたWebマーケティング・販促企画で事業成長を牽引。同時に、GAS・JavaScript・生成AIを用いた社内オペレーションの自動化により年間約600時間の工数を創出し、「攻めの施策」と「守りの仕組み化」を両立します。
+              </p>
+            </div>
+            <a href="#works" class="ghost-btn hero-stagger hero-stagger-4">
+              <span>Works</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Highlight KPI Section -->
+      <section class="kpi-section" aria-label="ハイライト実績">
+        <div class="kpi-grid">
+          <div class="kpi-item reveal">
+            <span class="kpi-label jp">年間業務工数削減</span>
+            <p class="kpi-value accent tabular">600<span class="kpi-unit">h</span></p>
+            <p class="kpi-context jp">GAS × 生成AIによる社内オペレーション自動化</p>
+          </div>
+
+          <div class="kpi-item reveal">
+            <span class="kpi-label jp">月次個人予算達成率</span>
+            <p class="kpi-value tabular">204<span class="kpi-unit">%</span></p>
+            <p class="kpi-context jp">データ分析・販促ディレクションによる最大化</p>
+          </div>
+
+          <div class="kpi-item reveal">
+            <span class="kpi-label jp">担当領域 売上成長率</span>
+            <p class="kpi-value tabular">120<span class="kpi-unit">%</span></p>
+            <p class="kpi-context jp">前年比／企画立案から制作・効果検証まで一貫推進</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Works Section (Filmstrip Horizontal Scroll + Results Table + GAS Project) -->
+      <section class="works-section" id="works" aria-labelledby="worksHeading">
+        <div class="works-header reveal">
+          <h2 class="works-heading" id="worksHeading">Works</h2>
+          <p class="works-hint">
+            <span class="works-hint-line" aria-hidden="true"></span>
+            <span>DRAG OR SCROLL HORIZONTALLY</span>
+          </p>
+        </div>
+
+        <div
+          class="filmstrip-viewport reveal"
+          id="filmstripViewport"
+          role="region"
+          aria-label="主要プロジェクト"
+          tabindex="0"
+        >
+          <div class="filmstrip-track">
+            <!-- Project 01 -->
+            <div class="filmstrip-frame-group">
+              <article class="film-card">
+                <svg class="film-sprocket-rail" aria-hidden="true">
+                  <defs>
+                    <pattern id="sprocket-pattern-1" width="36" height="22" patternUnits="userSpaceOnUse">
+                      <rect x="6" y="5" width="14" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1" />
+                    </pattern>
+                  </defs>
+                  <rect width="100%" height="22" fill="url(#sprocket-pattern-1)" />
+                </svg>
+
+                <button
+                  type="button"
+                  class="film-thumb-btn"
+                  data-project-index="0"
+                  aria-label="Webマーケ・特集企画ディレクションの詳細を開く"
+                >
+                  <img
+                    src="./src/assets/images/work_ec_merch_planning_1796789386368.jpg"
+                    alt="Webマーケ・特集企画ディレクション — GA4計測と売上伸長"
+                    referrerpolicy="no-referrer"
+                    draggable="false"
+                  />
+                  <div class="film-thumb-glow" aria-hidden="true"></div>
+                  <div class="film-thumb-fallback" aria-hidden="true">Webマーケ・特集企画ディレクション</div>
+                </button>
+
+                <svg class="film-sprocket-rail" aria-hidden="true">
+                  <rect width="100%" height="22" fill="url(#sprocket-pattern-1)" />
+                </svg>
+
+                <div class="film-meta">
+                  <h3 class="film-title jp">Webマーケ・特集企画ディレクション</h3>
+                  <span class="film-category tabular">Web Marketing · 予算達成率 204%</span>
+                </div>
+              </article>
+
+              <!-- Film Perforation Divider -->
+              <div class="film-perforation-divider" aria-hidden="true">
+                <svg class="film-perforation-svg" viewBox="0 0 24 220" preserveAspectRatio="none">
+                  <line x1="12" y1="0" x2="12" y2="220" stroke="rgba(237,232,223,0.1)" stroke-width="1" />
+                  <rect x="6" y="14" width="12" height="16" rx="2" fill="none" stroke="rgba(224,122,48,0.45)" stroke-width="1" />
+                  <rect x="6" y="48" width="12" height="16" rx="2" fill="none" stroke="rgba(237,232,223,0.22)" stroke-width="1" />
+                  <rect x="6" y="82" width="12" height="16" rx="2" fill="none" stroke="rgba(237,232,223,0.22)" stroke-width="1" />
+                  <rect x="6" y="116" width="12" height="16" rx="2" fill="none" stroke="rgba(237,232,223,0.22)" stroke-width="1" />
+                  <rect x="6" y="150" width="12" height="16" rx="2" fill="none" stroke="rgba(237,232,223,0.22)" stroke-width="1" />
+                  <rect x="6" y="184" width="12" height="16" rx="2" fill="none" stroke="rgba(224,122,48,0.45)" stroke-width="1" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Project 02 -->
+            <div class="filmstrip-frame-group">
+              <article class="film-card">
+                <svg class="film-sprocket-rail" aria-hidden="true">
+                  <rect width="100%" height="22" fill="url(#sprocket-pattern-1)" />
+                </svg>
+
+                <button
+                  type="button"
+                  class="film-thumb-btn"
+                  data-project-index="1"
+                  aria-label="EC・ブランドサイト運営／UI・販促クリエイティブ改善の詳細を開く"
+                >
+                  <img
+                    src="./src/assets/images/work_campaign_strategy_1796789387726.jpg"
+                    alt="EC・ブランドサイト運営とUI・販促クリエイティブ改善"
+                    referrerpolicy="no-referrer"
+                    draggable="false"
+                  />
+                  <div class="film-thumb-glow" aria-hidden="true"></div>
+                  <div class="film-thumb-fallback" aria-hidden="true">EC・ブランドサイト運営 / UI改善</div>
+                </button>
+
+                <svg class="film-sprocket-rail" aria-hidden="true">
+                  <rect width="100%" height="22" fill="url(#sprocket-pattern-1)" />
+                </svg>
+
+                <div class="film-meta">
+                  <h3 class="film-title jp">EC・ブランドサイト運営 / UI・販促改善</h3>
+                  <span class="film-category tabular">EC &amp; Creative · 前年比 120%</span>
+                </div>
+              </article>
+
+              <!-- Film Perforation Divider -->
+              <div class="film-perforation-divider" aria-hidden="true">
+                <svg class="film-perforation-svg" viewBox="0 0 24 220" preserveAspectRatio="none">
+                  <line x1="12" y1="0" x2="12" y2="220" stroke="rgba(237,232,223,0.1)" stroke-width="1" />
+                  <rect x="6" y="14" width="12" height="16" rx="2" fill="none" stroke="rgba(224,122,48,0.45)" stroke-width="1" />
+                  <rect x="6" y="48" width="12" height="16" rx="2" fill="none" stroke="rgba(237,232,223,0.22)" stroke-width="1" />
+                  <rect x="6" y="82" width="12" height="16" rx="2" fill="none" stroke="rgba(237,232,223,0.22)" stroke-width="1" />
+                  <rect x="6" y="116" width="12" height="16" rx="2" fill="none" stroke="rgba(237,232,223,0.22)" stroke-width="1" />
+                  <rect x="6" y="150" width="12" height="16" rx="2" fill="none" stroke="rgba(237,232,223,0.22)" stroke-width="1" />
+                  <rect x="6" y="184" width="12" height="16" rx="2" fill="none" stroke="rgba(224,122,48,0.45)" stroke-width="1" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Project 03 -->
+            <div class="filmstrip-frame-group">
+              <article class="film-card">
+                <svg class="film-sprocket-rail" aria-hidden="true">
+                  <rect width="100%" height="22" fill="url(#sprocket-pattern-1)" />
+                </svg>
+
+                <button
+                  type="button"
+                  class="film-thumb-btn"
+                  data-project-index="2"
+                  aria-label="業務自動化ツール・進行ダッシュボードの詳細を開く"
+                >
+                  <img
+                    src="./src/assets/images/work_gas_automation_1796789388282.jpg"
+                    alt="GAS・生成AI連携による業務自動化ツール・ダッシュボードUI"
+                    referrerpolicy="no-referrer"
+                    draggable="false"
+                  />
+                  <div class="film-thumb-glow" aria-hidden="true"></div>
+                  <div class="film-thumb-fallback" aria-hidden="true">業務自動化ツール / AI連携基盤</div>
+                </button>
+
+                <svg class="film-sprocket-rail" aria-hidden="true">
+                  <rect width="100%" height="22" fill="url(#sprocket-pattern-1)" />
+                </svg>
+
+                <div class="film-meta">
+                  <h3 class="film-title jp">業務自動化ツール / AI・GAS連携基盤</h3>
+                  <span class="film-category tabular">AI &amp; GAS · 年間600h削減</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- 実績テーブル & 自動化実績 -->
+        <div class="results-wrapper" id="results">
+          <div class="results-split reveal">
+            <div>
+              <p class="results-kicker">Track Record</p>
+              <h3 class="results-title jp">再現性ある<br />マーケティング・事業成果</h3>
+              <p class="results-note jp">
+                「何を打ったか」ではなく「どう数字を動かしたか」に焦点を当てた主要実績。データ分析・導線改善・標準化により安定した成長を実現。
+              </p>
+            </div>
+
+            <div class="table-scroll">
+              <table class="results-table">
+                <thead>
+                  <tr>
+                    <th class="jp">領域</th>
+                    <th class="jp">施策・プロジェクト</th>
+                    <th class="jp">アプローチ・改善内容</th>
+                    <th class="num jp">成果</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="cat jp">Webマーケ・販促</td>
+                    <td class="plan-name jp">オンラインくじ・特集企画ディレクション</td>
+                    <td class="jp">GA4計測と導線改善・クリエイティブ最適化</td>
+                    <td class="num rate tabular jp">月次予算 204%達成</td>
+                  </tr>
+                  <tr>
+                    <td class="cat jp">EC・事業成長</td>
+                    <td class="plan-name jp">通販・デジタル領域のマーチャンダイジング統括</td>
+                    <td class="jp">ユーザー行動分析に基づく商品企画・販促展開</td>
+                    <td class="num rate tabular jp">前年比 120%成長</td>
+                  </tr>
+                  <tr>
+                    <td class="cat jp">営業・顧客開拓</td>
+                    <td class="plan-name jp">法人・個人向け新規開拓セールス（前職実績）</td>
+                    <td class="jp">ターゲット選定とトーク・提案フローの標準化</td>
+                    <td class="num rate tabular jp">全96名中 総合利益3位（口座開設1位）</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Automation Project Block -->
+          <div class="automation-block reveal">
+            <div>
+              <p class="results-kicker">Automation Architecture</p>
+              <h3 class="automation-title jp">GAS × 生成AIによる定型業務・進行管理の自動化基盤</h3>
+              <p class="automation-stack">
+                Google Apps Script / JavaScript / Generative AI API / HTML・CSS / Discord Webhook
+              </p>
+
+              <div class="automation-details">
+                <div class="automation-row">
+                  <span class="automation-key jp">課題（Issue）</span>
+                  <p class="automation-val jp">
+                    EC・販促企画の拡大に伴い、進捗連絡・データ整形・タスク通知などの定型オペレーションが逼迫。
+                  </p>
+                </div>
+                <div class="automation-row">
+                  <span class="automation-key jp">設計（Approach）</span>
+                  <p class="automation-val jp">
+                    スプレッドシートをDB化し、GASと生成AIを組み合わせた自動判定・通知・HTML生成フローを独自構築。
+                  </p>
+                </div>
+                <div class="automation-row">
+                  <span class="automation-key jp">実装（Output）</span>
+                  <p class="automation-val jp">
+                    進捗報告HTMLメール自動生成、Discordタスク自動通知、シフト・販売データのCSV自動変換ツール群を内製化。
+                  </p>
+                </div>
+                <div class="automation-row">
+                  <span class="automation-key jp">成果（Impact）</span>
+                  <p class="automation-val jp">
+                    年間約600時間の工数削減を達成。ヒューマンエラーを解消し、企画・分析業務へのリソース集中を実現。
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="code-panel">
+              <div class="code-panel-bar">
+                <span class="code-filename">aiOpsNotifier.gs</span>
+                <button type="button" class="copy-code-btn" id="copyCodeBtn">Copy</button>
+              </div>
+              <pre class="code-pre"><code id="gasCodeSnippet"><span class="code-comment">// GAS × 生成AIによる日次進捗サマリー生成＆Webhook通知（機密値はスクリプトプロパティで管理）</span>
+<span class="code-kw">function</span> dispatchDailyProgress() {
+  <span class="code-kw">const</span> props = PropertiesService.getScriptProperties();
+  <span class="code-kw">const</span> apiKey = props.getProperty(<span class="code-const">'GEN_AI_API_KEY'</span>);
+  <span class="code-kw">const</span> webhookUrl = props.getProperty(<span class="code-const">'NOTIFY_WEBHOOK_URL'</span>);
+
+  <span class="code-kw">const</span> sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(<span class="code-const">'Tasks'</span>);
+  <span class="code-kw">const</span> pendingRows = sheet.getDataRange().getValues().filter(r =&gt; r[3] !== <span class="code-const">'DONE'</span>);
+
+  <span class="code-kw">const</span> summary = requestAiSummary(apiKey, pendingRows);
+  <span class="code-kw">const</span> payload = { content: <span class="code-const">'[Daily Ops Summary]\n'</span> + summary };
+
+  UrlFetchApp.fetch(webhookUrl, {
+    method: <span class="code-const">'post'</span>,
+    contentType: <span class="code-const">'application/json'</span>,
+    payload: JSON.stringify(payload)
+  });
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section (#f5f0e8 Light Contrast) -->
+      <section class="about-section" id="about" aria-labelledby="aboutHeading">
+        <div class="about-grid">
+          <div class="about-initial-col reveal" aria-hidden="true">
+            <span class="about-initial">Y</span>
+          </div>
+
+          <div class="about-content">
+            <p class="about-label reveal">About</p>
+            <h2 class="about-heading jp reveal" id="aboutHeading">
+              データで仮説を立て、技術とクリエイティブで仕組み化する。
+            </h2>
+            <p class="about-body jp reveal">
+              データ（GA4・SQL/BI学習）で仮説を立て、クリエイティブ（HTML/CSS・デザインツール）で形にし、テクノロジー（GAS・生成AI）で仕組み化する一貫したスタイルを強みとしています。さらに知的財産管理技能検定3級の知見を活かした法務・知財コンプライアンスの両立により、スピードと安全性を兼ね備えたディレクションを実現します。
+            </p>
+
+            <ul class="career-list reveal">
+              <li class="career-item jp">現在 — 株式会社メロンブックス 通販DL事業部｜企画・Webマーケ・業務自動化推進（GAS・生成AIで年間600時間削減／月次予算204%達成）</li>
+              <li class="career-item jp">2024 — NAHOK｜ECサイト運営・Webデザイン（Amazon・Yahoo!・独自ECの複数モール管理および越境発送オペレーション構築）</li>
+              <li class="career-item jp">2022–2023 — テレマート株式会社｜セールス（全社96名中 総合利益3位・新規口座開設1位を獲得後、Webデザイン職業訓練を経てIT・Web領域へ転身）</li>
+              <li class="career-item jp">資格・スキル習得 — 知的財産管理技能検定3級 取得 / IMA検定（Internet Marketing Analyst）取得 / SQL・BI・データ分析実務学習中</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section (#141414) -->
+      <section class="skills-section" id="skills" aria-labelledby="skillsHeading">
+        <div class="skills-container">
+          <div class="skills-header reveal">
+            <h2 class="skills-heading" id="skillsHeading">Skills</h2>
+            <span class="skills-sub">MARKETING · AUTOMATION · DIRECTION</span>
+          </div>
+
+          <div class="skills-row">
+            <!-- 1. Web Marketing & Analytics -->
+            <article class="skill-item reveal">
+              <div class="skill-icon-wrap" aria-hidden="true">
+                <svg class="skill-svg" viewBox="0 0 40 40">
+                  <polyline points="5,29 14,21 22,25 35,10" />
+                  <polyline points="27,10 35,10 35,18" />
+                  <line x1="5" y1="33" x2="35" y2="33" />
+                </svg>
+              </div>
+              <h3 class="skill-title-jp jp">Webマーケ・データ分析</h3>
+              <p class="skill-title-en">Web Marketing &amp; Analytics</p>
+              <p class="skill-tools jp">GA4 / Search Console / IMA検定 / 施策設計・KPI管理 / SQL・BI（学習中）</p>
+            </article>
+
+            <!-- 2. AI & Process Automation -->
+            <article class="skill-item reveal">
+              <div class="skill-icon-wrap" aria-hidden="true">
+                <svg class="skill-svg" viewBox="0 0 40 40">
+                  <polyline points="13,13 6,20 13,27" />
+                  <polyline points="27,13 34,20 27,27" />
+                  <line x1="22" y1="10" x2="18" y2="30" />
+                </svg>
+              </div>
+              <h3 class="skill-title-jp jp">生成AI・業務自動化</h3>
+              <p class="skill-title-en">AI &amp; Process Automation</p>
+              <p class="skill-tools jp">Google Apps Script (GAS) / JavaScript / 生成AIプロンプト・API活用 / Webhook連携</p>
+            </article>
+
+            <!-- 3. Direction & IP Compliance -->
+            <article class="skill-item reveal">
+              <div class="skill-icon-wrap" aria-hidden="true">
+                <svg class="skill-svg" viewBox="0 0 40 40">
+                  <path d="M20 5 L32 10 V19 C32 26.5 26.8 32.5 20 35 C13.2 32.5 8 26.5 8 19 V10 Z" />
+                  <polyline points="15,20 18.5,23.5 26,16" />
+                </svg>
+              </div>
+              <h3 class="skill-title-jp jp">企画ディレクション・知財管理</h3>
+              <p class="skill-title-en">Direction &amp; IP Compliance</p>
+              <p class="skill-tools jp">販促企画立案 / 進行管理 / 知的財産管理技能検定3級 / 外部折衝・ライティング</p>
+            </article>
+
+            <!-- 4. Web Design & Front-end -->
+            <article class="skill-item reveal">
+              <div class="skill-icon-wrap" aria-hidden="true">
+                <svg class="skill-svg" viewBox="0 0 40 40">
+                  <rect x="5" y="7" width="30" height="26" rx="1.5" />
+                  <line x1="5" y1="15" x2="35" y2="15" />
+                  <line x1="17" y1="15" x2="17" y2="33" />
+                  <line x1="22" y1="21" x2="30" y2="21" />
+                  <line x1="22" y1="26" x2="28" y2="26" />
+                </svg>
+              </div>
+              <h3 class="skill-title-jp jp">Web制作・UI実装</h3>
+              <p class="skill-title-en">Web Design &amp; Front-end</p>
+              <p class="skill-tools jp">HTML5 / CSS3 / Photoshop / Illustrator / ECモール構築・LP制作</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section (#0c0c0c) -->
+      <section class="contact-section" id="contact" aria-labelledby="contactHeading">
+        <div class="contact-inner">
+          <h2 class="contact-heading reveal" id="contactHeading">
+            <span>Let's Work</span>
+            <span>Together</span>
+          </h2>
+
+          <p class="contact-sub jp reveal">
+            Webマーケティング・企画ディレクション・業務自動化のご相談、お気軽にどうぞ。
+          </p>
+
+          <a href="mailto:yoshiki29029@gmail.com" class="contact-email reveal">
+            yoshiki29029@gmail.com
+          </a>
+
+          <div class="sns-row reveal" aria-label="Social Media Links">
+            <!-- X -->
+            <a
+              href="https://x.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="sns-link"
+              aria-label="X"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 4l16 16" />
+                <path d="M20 4L4 20" />
+              </svg>
+            </a>
+
+            <!-- Instagram -->
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="sns-link"
+              aria-label="Instagram"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="0.6" />
+              </svg>
+            </a>
+
+            <!-- YouTube -->
+            <a
+              href="https://youtube.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="sns-link"
+              aria-label="YouTube"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2.5" y="5.5" width="19" height="13" rx="3.5" />
+                <polygon points="10,9 16,12 10,15" />
+              </svg>
+            </a>
+
+            <!-- GitHub -->
+            <a
+              href="https://github.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="sns-link"
+              aria-label="GitHub"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-7 0C5.27.65 4.09 1 4.09 1A5.07 5.07 0 0 0 4 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 8 18.13V22" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-gradient-line" aria-hidden="true"></div>
+      <p class="footer-copy">© 2026 Yoshiki Matsuda</p>
+    </footer>
+
+    <!-- Project Preview Lightbox Modal -->
+    <div
+      class="lightbox"
+      id="workLightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightboxTitle"
+      aria-hidden="true"
+    >
+      <div class="lightbox-dialog">
+        <button
+          type="button"
+          class="lightbox-close"
+          id="lightboxClose"
+          aria-label="プレビューを閉じる"
+        >
+          ✕
+        </button>
+        <div class="lightbox-frame">
+          <img id="lightboxImg" src="" alt="" referrerpolicy="no-referrer" />
+        </div>
+        <div class="lightbox-info">
+          <h3 class="lightbox-title jp" id="lightboxTitle"></h3>
+          <span class="lightbox-category tabular" id="lightboxCategory"></span>
+        </div>
+        <p class="lightbox-desc jp" id="lightboxDesc"></p>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        'use strict';
+
+        // 1. Header scroll background & Mobile Navigation
+        const header = document.getElementById('siteHeader');
+        const hamburgerBtn = document.getElementById('hamburgerBtn');
+        const mobileDrawer = document.getElementById('mobileDrawer');
+        const mobileLinks = mobileDrawer.querySelectorAll('a');
+
+        function handleScroll() {
+          if (window.scrollY > 36) {
+            header.classList.add('scrolled');
+          } else {
+            header.classList.remove('scrolled');
+          }
+        }
+
+        window.addEventListener('scroll', handleScroll, { passive: true });
+        handleScroll();
+
+        function toggleDrawer(forceOpen) {
+          const isOpen =
+            typeof forceOpen === 'boolean'
+              ? forceOpen
+              : hamburgerBtn.getAttribute('aria-expanded') !== 'true';
+          hamburgerBtn.setAttribute('aria-expanded', String(isOpen));
+          mobileDrawer.setAttribute('aria-hidden', String(!isOpen));
+          mobileDrawer.classList.toggle('open', isOpen);
+          document.body.style.overflow = isOpen ? 'hidden' : '';
+        }
+
+        hamburgerBtn.addEventListener('click', function () {
+          toggleDrawer();
+        });
+
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            toggleDrawer(false);
+          });
+        });
+
+        // 2. Hero Background SVG Particle Animation (25 nodes, <150px links, mouse attraction)
+        const svg = document.getElementById('heroParticlesSvg');
+        const nodesGroup = document.getElementById('particleNodes');
+        const linesGroup = document.getElementById('particleLines');
+        const heroSection = document.getElementById('hero');
+        const svgNS = 'http://www.w3.org/2000/svg';
+
+        const PARTICLE_COUNT = 25;
+        const LINK_DISTANCE = 150;
+        const MOUSE_RADIUS = 190;
+        const COLORS = ['#e07a30', '#c9973a'];
+
+        let width = heroSection.clientWidth || window.innerWidth;
+        let height = heroSection.clientHeight || window.innerHeight;
+
+        const mouse = { x: -9999, y: -9999, active: false };
+        const particles = [];
+        const linePool = [];
+
+        function updateSvgViewBox() {
+          width = heroSection.clientWidth || window.innerWidth;
+          height = heroSection.clientHeight || window.innerHeight;
+          svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height);
+        }
+
+        updateSvgViewBox();
+        window.addEventListener('resize', updateSvgViewBox);
+
+        heroSection.addEventListener('mousemove', function (e) {
+          const rect = heroSection.getBoundingClientRect();
+          mouse.x = e.clientX - rect.left;
+          mouse.y = e.clientY - rect.top;
+          mouse.active = true;
+        });
+
+        heroSection.addEventListener('mouseleave', function () {
+          mouse.active = false;
+        });
+
+        for (let i = 0; i < PARTICLE_COUNT; i++) {
+          const radius = 1 + Math.random() * 1.5;
+          const opacity = 0.3 + Math.random() * 0.2;
+          const color = COLORS[Math.floor(Math.random() * COLORS.length)];
+          const angle = Math.random() * Math.PI * 2;
+          const speed = 0.14 + Math.random() * 0.22;
+
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('r', radius.toFixed(2));
+          circle.setAttribute('fill', color);
+          circle.setAttribute('opacity', opacity.toFixed(2));
+          nodesGroup.appendChild(circle);
+
+          particles.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            baseVx: Math.cos(angle) * speed,
+            baseVy: Math.sin(angle) * speed,
+            el: circle,
+          });
+        }
+
+        const maxLines = (PARTICLE_COUNT * (PARTICLE_COUNT - 1)) / 2;
+        for (let i = 0; i < maxLines; i++) {
+          const line = document.createElementNS(svgNS, 'line');
+          line.setAttribute('stroke', '#e07a30');
+          line.setAttribute('stroke-width', '0.5');
+          line.setAttribute('opacity', '0');
+          linesGroup.appendChild(line);
+          linePool.push(line);
+        }
+
+        const prefersReducedMotion = window.matchMedia(
+          '(prefers-reduced-motion: reduce)'
+        ).matches;
+
+        function renderParticlesFrame() {
+          for (let i = 0; i < PARTICLE_COUNT; i++) {
+            const p = particles[i];
+
+            if (!prefersReducedMotion) {
+              if (mouse.active) {
+                const dx = mouse.x - p.x;
+                const dy = mouse.y - p.y;
+                const dist = Math.hypot(dx, dy);
+                if (dist > 4 && dist < MOUSE_RADIUS) {
+                  const pull = (1 - dist / MOUSE_RADIUS) * 0.035;
+                  p.vx += (dx / dist) * pull;
+                  p.vy += (dy / dist) * pull;
+                }
+              }
+
+              p.vx += (p.baseVx - p.vx) * 0.02;
+              p.vy += (p.baseVy - p.vy) * 0.02;
+
+              p.x += p.vx;
+              p.y += p.vy;
+
+              if (p.x < -10) p.x = width + 10;
+              if (p.x > width + 10) p.x = -10;
+              if (p.y < -10) p.y = height + 10;
+              if (p.y > height + 10) p.y = -10;
+            }
+
+            p.el.setAttribute('cx', p.x.toFixed(1));
+            p.el.setAttribute('cy', p.y.toFixed(1));
+          }
+
+          let lineIdx = 0;
+          for (let i = 0; i < PARTICLE_COUNT; i++) {
+            for (let j = i + 1; j < PARTICLE_COUNT; j++) {
+              const a = particles[i];
+              const b = particles[j];
+              const dx = a.x - b.x;
+              const dy = a.y - b.y;
+              const dist = Math.hypot(dx, dy);
+
+              if (dist <= LINK_DISTANCE) {
+                const line = linePool[lineIdx++];
+                line.setAttribute('x1', a.x.toFixed(1));
+                line.setAttribute('y1', a.y.toFixed(1));
+                line.setAttribute('x2', b.x.toFixed(1));
+                line.setAttribute('y2', b.y.toFixed(1));
+                line.setAttribute('opacity', '0.12');
+              }
+            }
+          }
+
+          for (let k = lineIdx; k < maxLines; k++) {
+            if (linePool[k].getAttribute('opacity') !== '0') {
+              linePool[k].setAttribute('opacity', '0');
+            }
+          }
+
+          if (!prefersReducedMotion) {
+            requestAnimationFrame(renderParticlesFrame);
+          }
+        }
+
+        renderParticlesFrame();
+
+        // 3. Filmstrip Horizontal Drag & Wheel Scroll
+        const filmstrip = document.getElementById('filmstripViewport');
+        let isDragging = false;
+        let hasDragged = false;
+        let startX = 0;
+        let scrollStart = 0;
+
+        filmstrip.addEventListener('mousedown', function (e) {
+          isDragging = true;
+          hasDragged = false;
+          startX = e.pageX - filmstrip.offsetLeft;
+          scrollStart = filmstrip.scrollLeft;
+          filmstrip.classList.add('is-dragging');
+        });
+
+        window.addEventListener('mousemove', function (e) {
+          if (!isDragging) return;
+          const x = e.pageX - filmstrip.offsetLeft;
+          const walk = x - startX;
+          if (Math.abs(walk) > 5) {
+            hasDragged = true;
+          }
+          filmstrip.scrollLeft = scrollStart - walk * 1.25;
+        });
+
+        window.addEventListener('mouseup', function () {
+          if (!isDragging) return;
+          isDragging = false;
+          filmstrip.classList.remove('is-dragging');
+          setTimeout(function () {
+            hasDragged = false;
+          }, 50);
+        });
+
+        filmstrip.addEventListener(
+          'wheel',
+          function (e) {
+            if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+              const maxScroll = filmstrip.scrollWidth - filmstrip.clientWidth;
+              const atStart = filmstrip.scrollLeft <= 1 && e.deltaY < 0;
+              const atEnd = filmstrip.scrollLeft >= maxScroll - 1 && e.deltaY > 0;
+              if (!atStart && !atEnd && maxScroll > 0) {
+                e.preventDefault();
+                filmstrip.scrollLeft += e.deltaY * 1.1;
+              }
+            }
+          },
+          { passive: false }
+        );
+
+        // 4. Works Lightbox Modal
+        const projects = [
+          {
+            title: 'Webマーケ・特集企画ディレクション',
+            category: 'Web Marketing · 月次予算 204%達成',
+            src: './src/assets/images/work_ec_merch_planning_1796789386368.jpg',
+            desc: 'GA4によるユーザー行動・流入導線の計測を起点に、オンラインくじ・特集企画の訴求設計とクリエイティブを最適化。効果検証の高速化により月次予算204%達成へ導いた代表案件。',
+          },
+          {
+            title: 'EC・ブランドサイト運営 / UI・販促改善',
+            category: 'EC & Creative Direction · 前年比 120%成長',
+            src: './src/assets/images/work_campaign_strategy_1796789387726.jpg',
+            desc: 'Amazon・Yahoo!・独自ECなど複数モールおよびデジタル領域におけるマーチャンダイジングを統括。行動分析に基づく企画立案とUI・販促クリエイティブ改善で前年比120%成長を実現。',
+          },
+          {
+            title: '業務自動化ツール / AI・GAS連携基盤',
+            category: 'AI & GAS Automation · 年間約600時間削減',
+            src: './src/assets/images/work_gas_automation_1796789388282.jpg',
+            desc: 'スプレッドシートをDB化し、GAS・JavaScript・生成AI・Discord Webhookを統合。進捗報告HTMLメール自動生成、タスク自動通知、CSV自動変換ツール群の内製化で年間約600時間の工数を創出。',
+          },
+        ];
+
+        const lightbox = document.getElementById('workLightbox');
+        const lightboxClose = document.getElementById('lightboxClose');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxTitle = document.getElementById('lightboxTitle');
+        const lightboxCategory = document.getElementById('lightboxCategory');
+        const lightboxDesc = document.getElementById('lightboxDesc');
+        let lastTrigger = null;
+
+        function openLightbox(index, triggerEl) {
+          const item = projects[index];
+          if (!item) return;
+          lastTrigger = triggerEl || null;
+          lightboxImg.src = item.src;
+          lightboxImg.alt = item.title;
+          lightboxTitle.textContent = item.title;
+          lightboxCategory.textContent = item.category;
+          lightboxDesc.textContent = item.desc;
+          lightbox.classList.add('open');
+          lightbox.setAttribute('aria-hidden', 'false');
+          document.body.style.overflow = 'hidden';
+          lightboxClose.focus();
+        }
+
+        function closeLightbox() {
+          lightbox.classList.remove('open');
+          lightbox.setAttribute('aria-hidden', 'true');
+          document.body.style.overflow = '';
+          if (lastTrigger) {
+            lastTrigger.focus();
+          }
+        }
+
+        document.querySelectorAll('.film-thumb-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            if (hasDragged) return;
+            const idx = Number(btn.getAttribute('data-project-index'));
+            openLightbox(idx, btn);
+          });
+        });
+
+        lightboxClose.addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', function (e) {
+          if (e.target === lightbox) {
+            closeLightbox();
+          }
+        });
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') {
+            if (lightbox.classList.contains('open')) {
+              closeLightbox();
+            } else if (mobileDrawer.classList.contains('open')) {
+              toggleDrawer(false);
+            }
+          }
+        });
+
+        // 5. Copy GAS Code Snippet Button
+        const copyBtn = document.getElementById('copyCodeBtn');
+        const codeEl = document.getElementById('gasCodeSnippet');
+        if (copyBtn && codeEl) {
+          copyBtn.addEventListener('click', function () {
+            const text = codeEl.textContent || '';
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(text).then(function () {
+                copyBtn.textContent = 'Copied';
+                setTimeout(function () {
+                  copyBtn.textContent = 'Copy';
+                }, 1800);
+              });
+            }
+          });
+        }
+
+        // 6. IntersectionObserver Scroll Reveal
+        const revealEls = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window && !prefersReducedMotion) {
+          const observer = new IntersectionObserver(
+            function (entries, obs) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-visible');
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.14, rootMargin: '0px 0px -40px 0px' }
+          );
+
+          revealEls.forEach(function (el) {
+            observer.observe(el);
+          });
+        } else {
+          revealEls.forEach(function (el) {
+            el.classList.add('is-visible');
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
