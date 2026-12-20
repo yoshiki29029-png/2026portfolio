@@ -974,12 +974,17 @@
       }
 
       .about-heading {
-        font-size: clamp(1.75rem, 3.4vw, 2.6rem);
+        font-size: clamp(1.45rem, 3.4vw, 2.6rem);
         font-weight: 700;
         line-height: 1.4;
         color: var(--text-dark);
         margin-bottom: 1.75rem;
         text-wrap: balance;
+        word-break: auto-phrase;
+      }
+
+      .heading-phrase {
+        display: inline-block;
       }
 
       .about-body {
@@ -1179,37 +1184,58 @@
         transform: scaleX(1);
       }
 
-      .sns-row {
+      .contact-actions {
         display: flex;
+        flex-wrap: wrap;
         align-items: center;
         justify-content: center;
-        gap: clamp(1.5rem, 4vw, 2.5rem);
+        gap: 1rem;
       }
 
-      .sns-link {
-        width: 44px;
-        height: 44px;
+      .contact-action-btn {
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        color: var(--text-muted);
-        transition: color 0.2s var(--ease-editorial), transform 0.2s var(--ease-editorial);
+        gap: 0.65rem;
+        min-height: 44px;
+        padding: 0.7rem 1.4rem;
+        border: 1px solid rgba(237, 232, 223, 0.22);
+        font-family: 'Inter', 'Noto Sans JP', sans-serif;
+        font-size: 0.8125rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        color: var(--text-light);
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition:
+          border-color 0.2s var(--ease-editorial),
+          background-color 0.2s var(--ease-editorial),
+          color 0.2s var(--ease-editorial),
+          transform 0.2s var(--ease-editorial);
       }
 
-      .sns-link svg {
-        width: 20px;
-        height: 20px;
+      .contact-action-btn svg {
+        width: 17px;
+        height: 17px;
         stroke: currentColor;
-        stroke-width: 1.4;
+        stroke-width: 1.5;
         fill: none;
         stroke-linecap: round;
         stroke-linejoin: round;
+        flex-shrink: 0;
       }
 
-      .sns-link:hover,
-      .sns-link:focus-visible {
+      .contact-action-btn:hover,
+      .contact-action-btn:focus-visible {
+        border-color: var(--accent);
+        background-color: rgba(224, 122, 48, 0.1);
         color: var(--accent);
-        transform: translateY(-2px);
+        transform: translateY(-1px);
+      }
+
+      .contact-action-btn.is-copied {
+        border-color: var(--accent);
+        color: var(--accent);
       }
 
       /* Footer (#0a0a0a) */
@@ -1411,6 +1437,95 @@
         .automation-row {
           grid-template-columns: 1fr;
           gap: 0.4rem;
+        }
+
+        /* Track Record Table -> Mobile Stacked Cards */
+        .table-scroll {
+          overflow-x: visible;
+        }
+
+        .results-table {
+          min-width: 0;
+          width: 100%;
+          display: block;
+        }
+
+        .results-table thead {
+          display: none;
+        }
+
+        .results-table tbody {
+          display: flex;
+          flex-direction: column;
+          gap: 1.25rem;
+        }
+
+        .results-table tr {
+          display: flex;
+          flex-direction: column;
+          gap: 0.8rem;
+          padding: 1.35rem 1.25rem;
+          background-color: rgba(237, 232, 223, 0.025);
+          border: 1px solid var(--hairline-dark);
+        }
+
+        .results-table tr:hover td {
+          background-color: transparent;
+        }
+
+        .results-table td,
+        .results-table td.num {
+          display: block;
+          width: 100%;
+          padding: 0;
+          border-bottom: none;
+          text-align: left;
+        }
+
+        .results-table td.cat {
+          font-size: 0.78rem;
+          color: var(--accent-amber);
+          letter-spacing: 0.08em;
+          white-space: normal;
+        }
+
+        .results-table td.plan-name {
+          font-size: 1.05rem;
+          line-height: 1.45;
+          color: var(--text-light);
+        }
+
+        .results-table td.approach {
+          font-size: 0.875rem;
+          line-height: 1.75;
+          color: var(--text-secondary-light);
+        }
+
+        .results-table td.approach::before {
+          content: attr(data-label);
+          display: block;
+          font-size: 0.72rem;
+          color: var(--text-muted);
+          margin-bottom: 0.25rem;
+        }
+
+        .results-table td.rate {
+          padding-top: 0.85rem;
+          margin-top: 0.15rem;
+          border-top: 1px solid var(--hairline-dark);
+          font-size: 1rem;
+          line-height: 1.5;
+          white-space: normal;
+        }
+
+        .results-table td.rate::before {
+          content: attr(data-label);
+          display: block;
+          font-family: 'Noto Sans JP', sans-serif;
+          font-size: 0.72rem;
+          font-weight: 300;
+          color: var(--text-muted);
+          margin-bottom: 0.2rem;
         }
       }
 
@@ -1724,22 +1839,22 @@
                 </thead>
                 <tbody>
                   <tr>
-                    <td class="cat jp">Webマーケ・販促</td>
-                    <td class="plan-name jp">オンラインくじ・特集企画ディレクション</td>
-                    <td class="jp">GA4計測と導線改善・クリエイティブ最適化</td>
-                    <td class="num rate tabular jp">月次予算 204%達成</td>
+                    <td class="cat jp" data-label="領域">Webマーケ・販促</td>
+                    <td class="plan-name jp" data-label="施策・プロジェクト">オンラインくじ・特集企画ディレクション</td>
+                    <td class="approach jp" data-label="アプローチ・改善内容">GA4計測と導線改善・クリエイティブ最適化</td>
+                    <td class="num rate tabular jp" data-label="成果">月次予算 204%達成</td>
                   </tr>
                   <tr>
-                    <td class="cat jp">EC・事業成長</td>
-                    <td class="plan-name jp">通販・デジタル領域のマーチャンダイジング統括</td>
-                    <td class="jp">ユーザー行動分析に基づく商品企画・販促展開</td>
-                    <td class="num rate tabular jp">前年比 120%成長</td>
+                    <td class="cat jp" data-label="領域">EC・事業成長</td>
+                    <td class="plan-name jp" data-label="施策・プロジェクト">通販・デジタル領域のマーチャンダイジング統括</td>
+                    <td class="approach jp" data-label="アプローチ・改善内容">ユーザー行動分析に基づく商品企画・販促展開</td>
+                    <td class="num rate tabular jp" data-label="成果">前年比 120%成長</td>
                   </tr>
                   <tr>
-                    <td class="cat jp">営業・顧客開拓</td>
-                    <td class="plan-name jp">法人・個人向け新規開拓セールス（前職実績）</td>
-                    <td class="jp">ターゲット選定とトーク・提案フローの標準化</td>
-                    <td class="num rate tabular jp">全96名中 総合利益3位（口座開設1位）</td>
+                    <td class="cat jp" data-label="領域">営業・顧客開拓</td>
+                    <td class="plan-name jp" data-label="施策・プロジェクト">法人・個人向け新規開拓セールス（前職実績）</td>
+                    <td class="approach jp" data-label="アプローチ・改善内容">ターゲット選定とトーク・提案フローの標準化</td>
+                    <td class="num rate tabular jp" data-label="成果">全96名中 総合利益3位（口座開設1位）</td>
                   </tr>
                 </tbody>
               </table>
@@ -1821,7 +1936,7 @@
           <div class="about-content">
             <p class="about-label reveal">About</p>
             <h2 class="about-heading jp reveal" id="aboutHeading">
-              データで仮説を立て、技術とクリエイティブで仕組み化する。
+              <span class="heading-phrase">データで仮説を立て、</span><span class="heading-phrase">技術とクリエイティブで</span><span class="heading-phrase">仕組み化する。</span>
             </h2>
             <p class="about-body jp reveal">
               データ（GA4・SQL/BI学習）で仮説を立て、クリエイティブ（HTML/CSS・デザインツール）で形にし、テクノロジー（GAS・生成AI）で仕組み化する一貫したスタイルを強みとしています。さらに知的財産管理技能検定3級の知見を活かした法務・知財コンプライアンスの両立により、スピードと安全性を兼ね備えたディレクションを実現します。
@@ -1915,68 +2030,38 @@
           </h2>
 
           <p class="contact-sub jp reveal">
-            Webマーケティング・企画ディレクション・業務自動化のご相談、お気軽にどうぞ。
+            採用・面談に関するご連絡は、下記よりお願いいたします。
           </p>
 
           <a href="mailto:yoshiki29029@gmail.com" class="contact-email reveal">
             yoshiki29029@gmail.com
           </a>
 
-          <div class="sns-row reveal" aria-label="Social Media Links">
-            <!-- X -->
-            <a
-              href="https://x.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="sns-link"
-              aria-label="X"
+          <div class="contact-actions reveal" aria-label="Contact Actions">
+            <button
+              type="button"
+              class="contact-action-btn"
+              id="copyEmailBtn"
+              aria-label="メールアドレスをコピー"
             >
               <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M4 4l16 16" />
-                <path d="M20 4L4 20" />
+                <rect x="9" y="9" width="11" height="11" rx="1.5" />
+                <path d="M5 15H4a1.5 1.5 0 0 1-1.5-1.5V4A1.5 1.5 0 0 1 4 2.5h9.5A1.5 1.5 0 0 1 15 4v1" />
               </svg>
-            </a>
+              <span id="copyEmailLabel">メールアドレスをコピー</span>
+            </button>
 
-            <!-- Instagram -->
             <a
-              href="https://instagram.com"
+              href="https://github.com/yoshiki29029-png"
               target="_blank"
               rel="noopener noreferrer"
-              class="sns-link"
-              aria-label="Instagram"
-            >
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <rect x="3" y="3" width="18" height="18" rx="5" />
-                <circle cx="12" cy="12" r="4" />
-                <circle cx="17.5" cy="6.5" r="0.6" />
-              </svg>
-            </a>
-
-            <!-- YouTube -->
-            <a
-              href="https://youtube.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="sns-link"
-              aria-label="YouTube"
-            >
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <rect x="2.5" y="5.5" width="19" height="13" rx="3.5" />
-                <polygon points="10,9 16,12 10,15" />
-              </svg>
-            </a>
-
-            <!-- GitHub -->
-            <a
-              href="https://github.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="sns-link"
-              aria-label="GitHub"
+              class="contact-action-btn"
+              aria-label="GitHubプロフィールを開く"
             >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-7 0C5.27.65 4.09 1 4.09 1A5.07 5.07 0 0 0 4 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 8 18.13V22" />
               </svg>
+              <span>GitHub</span>
             </a>
           </div>
         </div>
@@ -2343,6 +2428,46 @@
                   copyBtn.textContent = 'Copy';
                 }, 1800);
               });
+            }
+          });
+        }
+
+        // 5b. Copy Email Button
+        const copyEmailBtn = document.getElementById('copyEmailBtn');
+        const copyEmailLabel = document.getElementById('copyEmailLabel');
+        if (copyEmailBtn && copyEmailLabel) {
+          copyEmailBtn.addEventListener('click', function () {
+            const email = 'yoshiki29029@gmail.com';
+            const onCopied = function () {
+              copyEmailBtn.classList.add('is-copied');
+              copyEmailLabel.textContent = 'コピーしました';
+              setTimeout(function () {
+                copyEmailBtn.classList.remove('is-copied');
+                copyEmailLabel.textContent = 'メールアドレスをコピー';
+              }, 2000);
+            };
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(email).then(onCopied).catch(function () {
+                const ta = document.createElement('textarea');
+                ta.value = email;
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                document.body.removeChild(ta);
+                onCopied();
+              });
+            } else {
+              const ta = document.createElement('textarea');
+              ta.value = email;
+              ta.style.position = 'fixed';
+              ta.style.opacity = '0';
+              document.body.appendChild(ta);
+              ta.select();
+              document.execCommand('copy');
+              document.body.removeChild(ta);
+              onCopied();
             }
           });
         }
